@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Wedding Invitation</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+    <!-- Opening letter -->
+    <section id="letterPage" class="letter-page">
+        <button id="letterButton" class="letter-button" aria-label="Open wedding invitation">
+            <picture>
+                <source media="(max-width: 600px)" srcset="images/letter-mobile.png" />
+                <img src="images/letter.png" alt="Open wedding invitation" class="letter-image" />
+            </picture>
+
+            <div class="letter-hero-text">
+                <p class="hero-subtitle">հարսանեկան հրավեր</p>
+                <h1>
+                    Հայկ<span class="amp">&</span>Օ<span class="tight">ֆ</span>ելյա
+                </h1>
+            </div>
+
+            <div class="click-hint">
+                <img src="images/click_icon.svg" class="click-icon" alt="">
+            </div>
+        </button>
+    </section>
+
+    <!-- Invitation -->
+    <main id="invitationPage" class="invitation-page hidden">
+
+        <!-- Hero -->
+        <section class="hero">
+            <div class="hero-text">
+                <p class="hero-subtitle">հարսանեկան <br>հրավեր</p>
+                <h1>
+                    Հայկ<span class="amp">&</span>Օ<span class="tight">ֆ</span>ելյա
+                </h1>
+
+            </div>
+            <div class="hero-date">
+                <span class="hero-line"></span>
+                <p>01.07.2026</p>
+            </div>
+        </section>
+
+        <!-- Couple photos -->
+        <section class="couple-section">
+            <div class="section-intro reveal">
+                <h2>Հարգելի Հյուրեր</h2>
+                <p>Սիրով հրավիրում ենք ձեզ՝ <br>անցկացնելու մեզ հետ մեր կյանքի ամենակարևոր օրը</p>
+            </div>
+
+            <div class="couple-photos">
+                <img src="images/left_pic.png" alt="Couple photo" class="side-photo from-left reveal" />
+                <img src="images/right_pic.png" alt="Couple photo" class="side-photo from-right reveal" />
+            </div>
+
+            <div class="event-break reveal">
+                <p>Պսակադրությունը տեղի կունենա</p>
+                <span class="divider"></span>
+                <h3>15 : 00</h3>
+                <h2>Սուրբ Սարգիս եկեղեցում</h2>
+                <p>ք. Երևան, Նոր Նորք, Գալշոյան փողոց</p>
+                <a href="https://www.google.com/maps/place/Saint+Sargis+Church/@40.1814849,44.5469635,15z/data=!3m1!4b1!4m6!3m5!1s0x406abd7460af15e7:0x70d40d0add75bb7f!8m2!3d40.18147!4d44.5654175!16s%2Fg%2F11thkvkfc4?entry=ttu&g_ep=EgoyMDI2MDQyOS4wIKXMDSoASAFQAw%3D%3D"
+                    class="map-button">ԻՆՉՊԵՍ ՀԱՍՆԵԼ</a>
+            </div>
+
+            <img src="images/church.png" alt="Church" class="full-photo reveal" />
+
+            <div class="event-break reveal">
+                <p>Հարսանյաց հանդիսությունը տեղի կունենա</p>
+                <span class="divider"></span>
+                <h3>17 : 00</h3>
+                <h2>«Վալենսիա» ռեստորանային համալիրում</h2>
+                <p>ք. Երևան, Միասնիկյան 40</p>
+                <a href="https://www.google.com/maps/place/Valencia/@40.2063829,44.5585557,17z/data=!4m6!3m5!1s0x406aa39a9231c911:0xb74ed380c9a547cf!8m2!3d40.2063788!4d44.5611306!16s%2Fg%2F11h2gqgv4h?entry=ttu&g_ep=EgoyMDI2MDQyOS4wIKXMDSoASAFQAw%3D%3D"
+                    class="map-button">ԻՆՉՊԵՍ ՀԱՍՆԵԼ</a>
+            </div>
+
+            <img src="images/restaurant.png" alt="Restaurant" class="full-photo reveal" />
+        </section>
+        <section class="ending">
+            <img src="images/last_pic.png" class="ending-image">
+
+            <div class="ending-text">
+                <h2>Սիրով կսպասենք</h2>
+            </div>
+
+            <div class="heart-line reveal-heart">
+                <svg width="832" height="193" viewBox="0 0 832 193" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                        d="M831.814 182.272C729.226 187.729 644.836 161.36 592.504 138.561C606.616 125.334      619.007 109.948 629.221 92.7253C643.924 67.9542 647.638 43.3702 639.4 25.2807C633.458 12.2236 621.843 3.5869 606.735 0.951678C571.233 -5.23684 553.778 20.4353 549.152 28.715C544.881 23.6146 532.288 11.8836 507.506 13.2607C488.514 14.3148 472.966 25.0427 466.906 41.245C459.579 60.8476 467.125 83.6635 487.586 103.827C515.305 131.148 557.66 146.62 558.099 146.773L559.011 147.096L559.754 146.467C560.344 145.974 566.017 141.111 572.904 133.376C577.125 135.433 581.666 137.558 586.46 139.717C562.877 160.935 530.009 180.385 485.56 187.134C421.36 196.876 315.547 176.083 194.035 150.02C81.3852 125.844 24.343 153.522 0 165.338L0.658375 166.902L1.46868 168.399C25.5078 156.736 81.8073 129.414 193.343 153.335C294.158 174.961 384.221 192.966 448.978 192.966C462.483 192.966 474.891 192.184 486.066 190.483C524.961 184.584 560.75 167.276 589.684 141.145C602.717 146.892 617.707 152.859 634.471 158.487C698.671 180.062 765.133 189.191 832 185.638L831.814 182.238V182.272ZM572.043 129.091C555.162 120.795 543.564 113.841 538.078 110.39C523.323 101.09 515.896 89.9201 517.702 79.7362C518.917 72.8506 524.353 67.4102 531.545 65.8971C533.165 65.557 534.719 65.404 536.204 65.404C548.511 65.404 555.466 76.0979 555.786 76.608L557.728 79.6682L558.825 76.1999C562.64 64.0779 573.85 59.4535 582.966 61.1367C589.786 62.3948 596.859 67.7672 596.234 79.0392C595.171 98.2678 582.577 116.799 572.06 129.074L572.043 129.091ZM589.279 137.15C584.299 134.94 579.623 132.764 575.268 130.672C585.987 118.057 598.479 99.2538 599.594 79.2432C600.218 68.1413 593.922 59.7255 583.573 57.8214C574.035 56.0532 561.914 60.6096 556.715 72.2896C552.984 67.9542 544.003 59.8276 530.87 62.5818C522.328 64.3839 515.845 70.8785 514.393 79.1582C512.334 90.7871 520.319 103.215 536.305 113.297C542.4 117.139 553.761 123.906 569.68 131.812C564.43 137.66 560.024 141.723 558.336 143.236C552.039 140.839 514.917 125.98 489.966 101.413C470.502 82.2354 463.259 60.7456 470.08 42.4521C475.65 27.5249 490.067 17.6471 507.708 16.661C509.008 16.593 510.257 16.559 511.49 16.559C537.504 16.559 547.582 32.1153 548.004 32.8123L549.692 35.5325L550.975 32.5913C551.6 31.1462 566.861 -2.53361 606.177 4.33496C620.172 6.78316 630.892 14.7398 636.361 26.7428C644.127 43.8122 640.48 67.2402 626.368 91.0251C618.67 103.98 606.65 120.965 589.313 137.184L589.279 137.15Z"
+                        fill="none" stroke="#CE9594" stroke-width="3" />
+                </svg>
+            </div>
+            </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
