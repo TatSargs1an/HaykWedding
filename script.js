@@ -1,8 +1,14 @@
 const letterButton = document.getElementById("letterButton");
 const letterPage = document.getElementById("letterPage");
 const invitationPage = document.getElementById("invitationPage");
+const revealElements = document.querySelectorAll(".reveal");
+const weddingMusic = document.getElementById("weddingMusic");
+
+
 
 letterButton.addEventListener("click", () => {
+    weddingMusic.play();
+
     letterPage.classList.add("fade-out");
 
     setTimeout(() => {
@@ -11,8 +17,6 @@ letterButton.addEventListener("click", () => {
         window.scrollTo(0, 0);
     }, 600);
 });
-
-const revealElements = document.querySelectorAll(".reveal");
 
 const observer = new IntersectionObserver(
     entries => {

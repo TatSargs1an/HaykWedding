@@ -465,6 +465,7 @@ img {
 
     .hero-subtitle {
         font-size: clamp(20px, 6vw, 30px);
+
     }
 
     .hero h1 {
